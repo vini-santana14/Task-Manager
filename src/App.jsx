@@ -1,9 +1,10 @@
 import Tasks from "./components/Tasks"
+import Sidebar from "./components/Sidebar"
 
 function App() {
   return (
     <div>
-      <h1 class="bg-red-400">Teste</h1>
+      <Sidebar />
     </div>
   )
 }

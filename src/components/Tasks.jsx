@@ -1,6 +1,6 @@
 import Button from "./Button"
-import AddIcon from "../Assets/icons/add.svg?react"
-import TrashIcon from "../Assets/icons/trash.svg?react"
+import AddIcon from "../assets/icons/add.svg?react"
+import TrashIcon from "../assets/icons/trash.svg?react"
 
 const Tasks = () => {
   return (
@@ -22,6 +22,14 @@ const Tasks = () => {
             Adicionar tarefa
             <AddIcon />
           </Button>
+        </div>
+      </div>
+
+      {/* LISTA DE TAREFAS */}
+
+      <div class="rounded-xl bg-white p-6">
+        <div class="flex">
+          <p>Manhã</p>
         </div>
       </div>
     </div>

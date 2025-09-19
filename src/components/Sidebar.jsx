@@ -1,6 +1,6 @@
 import SidebarButton from "./SidebarButton"
-import HomeIcon from "../Assets/icons/home.svg?react"
-import TasksIcon from "../Assets/icons/tasks.svg?react"
+import HomeIcon from "../assets/icons/home.svg?react"
+import TasksIcon from "../assets/icons/tasks.svg?react"
 
 const Sidebar = () => {
   return (

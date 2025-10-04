@@ -5,19 +5,27 @@ import SunIcon from "../assets/icons/sun.svg?react"
 import CloudSun from "../assets/icons/cloud-sun.svg?react"
 import MoonIcon from "../assets/icons/moon.svg?react"
 import TasksSeparator from "./TasksSeparator"
+import { useState } from "react"
+import TASKS from "../constants/tasks"
+import TaskItem from "./TaskItem"
 
 const Tasks = () => {
+  const [tasks] = useState(TASKS)
+
+  const morningTasks = tasks.filter((task) => task.time === "morning")
+  const afternoonTasks = tasks.filter((task) => task.time === "afternoon")
+  const eveningTasks = tasks.filter((task) => task.time === "evening")
   return (
-    <div class="w-full px-8 py-16">
-      <div class="flex w-full justify-between">
+    <div className="w-full px-8 py-16">
+      <div className="flex w-full justify-between">
         <div>
-          <span class="text-xs font-semibold text-[#00ADB5]">
+          <span className="text-xs font-semibold text-[#00ADB5]">
             Minhas Tarefas
           </span>
-          <h2 class="text-xl font-semibold">Minhas Tarefas</h2>
+          <h2 className="text-xl font-semibold">Minhas Tarefas</h2>
         </div>
 
-        <div class="flex items-center gap-3">
+        <div className="flex items-center gap-3">
           <Button variant="ghost">
             Limpar tarefas
             <TrashIcon />
@@ -29,17 +37,26 @@ const Tasks = () => {
         </div>
       </div>
 
-      <div class="rounded-xl bg-white p-6">
-        <div class="space-y-3">
+      <div className="rounded-xl bg-white p-6">
+        <div className="space-y-3">
           <TasksSeparator title="Manhã" icon={<SunIcon />} />
+          {morningTasks.map((task) => (
+            <TaskItem task={task} />
+          ))}
         </div>
 
-        <div class="my-6 space-y-3">
+        <div className="my-6 space-y-3">
           <TasksSeparator title="Tarde" icon={<CloudSun />} />
+          {afternoonTasks.map((task) => (
+            <TaskItem task={task} />
+          ))}
         </div>
 
-        <div class="space-y-3">
+        <div className="space-y-3">
           <TasksSeparator title="Noite" icon={<MoonIcon />} />
+          {eveningTasks.map((task) => (
+            <TaskItem task={task} />
+          ))}
         </div>
       </div>
     </div>
@@ -47,3 +64,6 @@ const Tasks = () => {
 }
 
 export default Tasks
+
+/* PAREI NO 08:08 */
+/* PAREI NO 12:40 */

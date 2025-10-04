@@ -11,7 +11,7 @@ const SidebarButton = ({ children, variant }) => {
   return (
     <a
       href="#"
-      class={`flex items-center gap-2 rounded-lg px-6 py-3 ${getVariantClasses()}`}
+      className={`flex items-center gap-2 rounded-lg px-6 py-3 ${getVariantClasses()}`}
     >
       {children}
     </a>

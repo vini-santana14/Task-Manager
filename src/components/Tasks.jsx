@@ -64,6 +64,3 @@ const Tasks = () => {
 }
 
 export default Tasks
-
-/* PAREI NO 08:08 */
-/* PAREI NO 12:40 */

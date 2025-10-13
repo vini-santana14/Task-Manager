@@ -1,8 +1,10 @@
 import CheckIcon from "../assets/icons/check.svg?react"
 import LoaderIcon from "../assets/icons/loader.svg?react"
-import DetailsIcon from "../assets/icons/details.svg/?react"
+import DetailsIcon from "../assets/icons/details.svg?react"
+import TrashIcon from "../assets/icons/trash.svg?react"
+import Button from "../components/Button"
 
-const TaskItem = ({ task, handleTaskCheckboxClick }) => {
+const TaskItem = ({ task, handleCheckboxClick, handleDeleteClick }) => {
   const getStatusClasses = () => {
     if (task.status === "done") return "bg-[#00ADB5]/10"
     if (task.status === "in_progress") return "bg-[#FFAA04]/10"
@@ -28,7 +30,7 @@ const TaskItem = ({ task, handleTaskCheckboxClick }) => {
             checked={task.status === "done"}
             readOnly
             className="absolute h-full w-full cursor-pointer opacity-0"
-            onChange={() => handleTaskCheckboxClick(task.id)}
+            onChange={() => handleCheckboxClick(task.id)}
           />
           {task.status === "done" && (
             <CheckIcon className="h-3 w-3 text-white" />
@@ -40,9 +42,14 @@ const TaskItem = ({ task, handleTaskCheckboxClick }) => {
         <span className="text-[#2B2D42]">{task.title}</span>
       </div>
 
-      <a href="#" className="transition hover:opacity-75">
-        <DetailsIcon />
-      </a>
+      <div className="flex items-center gap-2">
+        <Button variant="ghost" onClick={() => handleDeleteClick(task.id)}>
+          <TrashIcon className="text-[#9A9C9F]" />
+        </Button>
+        <a href="#" className="transition hover:opacity-75">
+          <DetailsIcon />
+        </a>
+      </div>
     </div>
   )
 }

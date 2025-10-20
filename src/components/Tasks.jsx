@@ -1,4 +1,6 @@
-import Button from "./Button"
+import { toast } from "sonner"
+import { useState } from "react"
+
 import {
   CloudSunIcon,
   TrashIcon,
@@ -6,14 +8,15 @@ import {
   SunIcon,
   MoonIcon,
 } from "../assets/icons"
-import TasksSeparator from "./TasksSeparator"
-import { useState } from "react"
 import TASKS from "../constants/tasks"
+import AddTaskDialog from "./AddTaskDialog"
+import Button from "./Button"
 import TaskItem from "./TaskItem"
-import { toast } from "sonner"
+import TasksSeparator from "./TasksSeparator"
 
 const Tasks = () => {
   const [tasks, setTasks] = useState(TASKS)
+  const [AddTaskDialogIsOpen, setAddTaskDialogIsOpen] = useState(false)
 
   const morningTasks = tasks.filter((task) => task.time === "morning")
   const afternoonTasks = tasks.filter((task) => task.time === "afternoon")
@@ -51,6 +54,7 @@ const Tasks = () => {
   return (
     <div className="w-full space-y-6 px-8 py-16">
       <div className="flex w-full justify-between">
+        <AddTaskDialog isOpen={AddTaskDialogIsOpen} />
         <div>
           <span className="text-xs font-semibold text-[#00ADB5]">
             Minhas Tarefas
@@ -63,8 +67,11 @@ const Tasks = () => {
             Limpar tarefas
             <TrashIcon />
           </Button>
-          <Button variant="primary">
-            Adicionar tarefa
+          <Button
+            variant="primary"
+            onClick={() => setAddTaskDialogIsOpen(true)}
+          >
+            Nova tarefa
             <AddIcon />
           </Button>
         </div>

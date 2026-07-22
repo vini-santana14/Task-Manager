@@ -49,13 +49,13 @@ docs/
 ### Clone o repositório
 
 ```bash
-git clone https://github.com/vini0santana14/Task-manager.git
+git clone https://github.com/vini-santana14/Task-manager.git
 ```
 
 ### Entre na pasta
 
 ```bash
-cd task-manager
+cd Task-manager
 ```
 
 ### Instale as dependências

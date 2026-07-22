@@ -49,7 +49,7 @@ docs/
 ### Clone o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/task-manager.git
+git clone https://github.com/vini0santana14/Task-manager.git
 ```
 
 ### Entre na pasta
@@ -82,19 +82,16 @@ http://localhost:3000
 
 ---
 
-## 📚 Objetivos de aprendizado
+## 💡 O que aprendi
 
-Durante o desenvolvimento deste projeto foram praticados conceitos como:
+Durante este projeto pude aprofundar meus conhecimentos em:
 
-- Componentização
-- CRUD completo
-- Banco de dados com Prisma
-- Integração Front-end e Back-end
-- Organização de código
-- Responsividade
-- Gerenciamento de estado
-- Boas práticas com Git e GitHub
-
+- Estruturação de aplicações com Next.js;
+- Utilização do Prisma ORM;
+- Integração com banco de dados PostgreSQL;
+- Organização de componentes React;
+- Gerenciamento de estados;
+- Boas práticas de desenvolvimento e versionamento com Git.
 ---
 
 ## 📌 Melhorias futuras
@@ -112,7 +109,7 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 
 Desenvolvido por **Vinícius Santana**.
 
-LinkedIn: *(adicione seu LinkedIn aqui)*
+LinkedIn: *https://linkedin.com/in/dev-vinicius-santana*
 
 ---
 

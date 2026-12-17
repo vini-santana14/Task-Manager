@@ -1,8 +1,8 @@
 # 📋 Task Manager
 
-Um sistema de gerenciamento de tarefas desenvolvido com foco no aprendizado de desenvolvimento Full Stack. O projeto permite criar, visualizar, editar e excluir tarefas, proporcionando uma experiência simples e intuitiva para organização do dia a dia.
+Um sistema de gerenciamento de tarefas desenvolvido com foco no aprendizado de desenvolvimento front-end. O projeto permite criar, visualizar, editar e excluir tarefas, proporcionando uma experiência simples e intuitiva para organização do dia a dia. As tarefas são salvas no navegador, usando `localStorage`.
 
-> **Este projeto foi desenvolvido acompanhando as aulas da comunidade Full Stack Club**, com o objetivo de praticar conceitos de desenvolvimento Full Stack e aprimorar minhas habilidades.
+> **Este projeto foi desenvolvido acompanhando as aulas da comunidade Full Stack Club**, com o objetivo de praticar conceitos de desenvolvimento front-end e aprimorar minhas habilidades.
 
 ---
 
@@ -21,26 +21,10 @@ Um sistema de gerenciamento de tarefas desenvolvido com foco no aprendizado de d
 
 - HTML5
 - CSS3
-- JavaScript / TypeScript
+- JavaScript
 - React
-- Next.js
-- Prisma
-- PostgreSQL
+- Vite
 - Tailwind CSS
-- Outras bibliotecas utilizadas no projeto
-
----
-
-## 📷 Demonstração
-
-Adicione aqui capturas de tela ou um GIF mostrando o funcionamento do sistema.
-
-```text
-docs/
- ├── home.png
- ├── dashboard.png
- └── tasks.gif
-```
 
 ---
 
@@ -49,13 +33,13 @@ docs/
 ### Clone o repositório
 
 ```bash
-git clone https://github.com/vini-santana14/Task-manager.git
+git clone https://github.com/vini-santana14/Task-Manager.git
 ```
 
 ### Entre na pasta
 
 ```bash
-cd Task-manager
+cd Task-Manager
 ```
 
 ### Instale as dependências
@@ -64,55 +48,59 @@ cd Task-manager
 npm install
 ```
 
-### Configure as variáveis de ambiente
-
-Crie um arquivo `.env` seguindo o modelo do `.env.example`.
-
 ### Execute o projeto
 
 ```bash
 npm run dev
 ```
 
-O projeto estará disponível em:
+### Acesse no navegador
 
-```
-http://localhost:3000
+```text
+http://localhost:5173
 ```
 
 ---
 
-## 💡 O que aprendi
+## 💡 O que aprendi neste projeto
 
-Durante este projeto pude aprofundar meus conhecimentos em:
+Durante o desenvolvimento do **Task Manager**, pratiquei conceitos importantes, como:
 
-- Estruturação de aplicações com Next.js;
-- Utilização do Prisma ORM;
-- Integração com banco de dados PostgreSQL;
-- Organização de componentes React;
-- Gerenciamento de estados;
-- Boas práticas de desenvolvimento e versionamento com Git.
+- Estruturação de aplicações com React e Vite
+- Criação de componentes reutilizáveis
+- Gerenciamento de estado
+- Persistência de tarefas no navegador com `localStorage`
+- Estilização com Tailwind CSS
+- Boas práticas de organização de código
+- Desenvolvimento de interfaces responsivas
+
 ---
 
-## 📌 Melhorias futuras
+## 🔮 Melhorias futuras
 
-- [ ] Sistema de autenticação
-- [ ] Filtros por categoria
-- [ ] Pesquisa de tarefas
-- [ ] Drag and Drop
-- [ ] Modo escuro
-- [ ] Notificações
+Algumas ideias para evoluir o projeto:
+
+- Autenticação de usuários
+- Categorias de tarefas
+- Prioridades e prazos
+- Modo escuro
+- Busca e filtros avançados
+- Notificações
+- Deploy em produção
 
 ---
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **Vinícius Santana**.
+**Vinícius Santana**
 
-LinkedIn: *https://linkedin.com/in/dev-vinicius-santana*
+- GitHub: https://github.com/vini-santana14
+- LinkedIn: https://www.linkedin.com/in/dev-vinicius-santana
 
 ---
 
-## 🙏 Créditos
+## 📚 Créditos
 
-Projeto desenvolvido para fins de estudo acompanhando a comunidade **Full Stack Club**. Todo o desenvolvimento teve como objetivo praticar tecnologias modernas do ecossistema JavaScript e consolidar conhecimentos em desenvolvimento Full Stack.
+Este projeto foi desenvolvido acompanhando as aulas da comunidade **Full Stack Club**.
+
+Todo o desenvolvimento teve como objetivo praticar tecnologias modernas do ecossistema JavaScript.
